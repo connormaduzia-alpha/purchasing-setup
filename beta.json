@@ -1,6 +1,8 @@
 {
-  "version": "1.6.0",
+  "version": "1.7.0",
   "channel": "beta",
-  "mac-arm64": { "url": "https://github.com/connormaduzia-alpha/purchasing-setup/releases/download/v1.6.0/Purchasing-1.6.0-mac-arm64.tar.gz", "sha256": "95a0b01f7d890dd2d0bc0ec30b3a22b2513924c84081a9d4e8afa6ff83c823bf" },
-  "mac-x64": { "url": "https://github.com/connormaduzia-alpha/purchasing-setup/releases/download/v1.6.0/Purchasing-1.6.0-mac-x64.tar.gz", "sha256": "eca1633c308a4f8c5556d69ceacf486db79b0be52c87062ca8ca35f7e3258f59" }
+  "mac-arm64": { "url": "https://github.com/connormaduzia-alpha/purchasing-setup/releases/download/v1.7.0/Purchasing-1.7.0-mac-arm64.tar.gz", "sha256": "8c65cc870d7ca29c920c8a9f37a2100aab361dc35a5ec771388846fdca2e6da6" },
+  "mac-x64": { "url": "https://github.com/connormaduzia-alpha/purchasing-setup/releases/download/v1.7.0/Purchasing-1.7.0-mac-x64.tar.gz", "sha256": "0c476173d7cb476fb2948fd6e8ad6180484a762318238899ae60334842e25356" },
+  "win-x64": { "url": "https://github.com/connormaduzia-alpha/purchasing-setup/releases/download/v1.7.0/Purchasing-1.7.0-win-x64.zip", "sha256": "eaeeb30ec1dc215f435212ad5fa477de0689409cd7f0f45bed1f4d935e1f4485" },
+  "win-arm64": { "url": "https://github.com/connormaduzia-alpha/purchasing-setup/releases/download/v1.7.0/Purchasing-1.7.0-win-arm64.zip", "sha256": "a347409fa4596254d9ee718097ecae386bd2b42863b21b601237dad224917dc8" }
 }
