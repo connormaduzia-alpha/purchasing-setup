@@ -1,0 +1,6 @@
+{
+  "version": "1.6.0",
+  "channel": "beta",
+  "mac-arm64": { "url": "https://github.com/connormaduzia-alpha/purchasing-setup/releases/download/v1.6.0/Purchasing-1.6.0-mac-arm64.tar.gz", "sha256": "95a0b01f7d890dd2d0bc0ec30b3a22b2513924c84081a9d4e8afa6ff83c823bf" },
+  "mac-x64": { "url": "https://github.com/connormaduzia-alpha/purchasing-setup/releases/download/v1.6.0/Purchasing-1.6.0-mac-x64.tar.gz", "sha256": "eca1633c308a4f8c5556d69ceacf486db79b0be52c87062ca8ca35f7e3258f59" }
+}
